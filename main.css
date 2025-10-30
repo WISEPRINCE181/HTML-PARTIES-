@@ -1,0 +1,21 @@
+html{font-size: 22px;
+        }
+      body {
+      background-color:#333;
+      color: whitesmoke;
+      padding-bottom:1000px;
+      width: 100%;
+      text-align: center;
+      place-content: ;
+        }
+        a{color:aliceblue;}
+        a:visited{color: lightgray;}
+        a:hover{color: #eee;
+        }
+        
+        table, tr, th, td, caption{
+          border: 1px solid #eee;
+          font-family: Courier New Courier Monospace ;
+          border-collapse: collapse;
+          padding-block: 0.5rem;
+        }
